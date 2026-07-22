@@ -1,0 +1,6 @@
+{
+  "name": "心安岛",
+  "description": "专为精神分裂症患者设计的纯本地、无联网隐私安全守护与健康管理工具，提供用药打卡、状态随手记和复诊报告生成。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
